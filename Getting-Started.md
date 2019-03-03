@@ -11,7 +11,7 @@ Libraries descriptions:
 * Renderer - Library that contains classes to help `Core` handle rendering, and also contains wrapper to GLGDI and OpenTK libraries
 * Content - Content management library, in first moment can be seen that library doesn't required by engine, but thats not right, rendering engine uses `Texture` type from that library, and makes it required by engine
 * Utilities - Utilitary engine classes and methods like `Logger`, `Debugging` etc, `Core` links to all of that classes, which makes it also required by engine.
-* Input - Input handling helpers, it helps to use Keyboard, Gamepad, Mouse input to control your game. That library is not used straight by engine, and if you haven't any other input handling libraries, you will unable to process input and control game
+* Input - Input handling helpers, it helps to use Keyboard, Gamepad, Mouse input to control your game.
 
 ### Step 3 - Create an Windows Forms project
 Just create a new Windows Forms application project which contains all needed libraries for engine, delete standart template form and remove `Application.Run(new Form1())` line from `Program.cs`, it is going to be replaced by engine alternative
