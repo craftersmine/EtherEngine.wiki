@@ -17,7 +17,7 @@ static void Main(string[] args)
     Game.Run(new Window("My game", WindowSizePresets.FullHD, true);
 }
 ```
-This will immediately start game and show light blue window
+This will immediately start game and show black window
 
 Game class have an event which called GameStarted, it occurs when game engine initialized completely and it's makes this event very important
 
